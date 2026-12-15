@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://idun7.github.io/sitemap.xml
